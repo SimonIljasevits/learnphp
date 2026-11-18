@@ -23,6 +23,26 @@ class PublicController
         view('us', compact('title', 'posts'));
     }
 
+    public function tech()
+    {
+        $title = 'Technology';
+        $posts = [
+            (object) [
+                'title' => 'New ARM Laptops Push Battery Life Past 20 Hours',
+                'created_at' => 'November 18, 2026',
+                'author' => 'Simon',
+                'body' => 'Recent efficiency improvements in mobile processors are making all-day battery life standard even under heavy developer workloads.',
+            ],
+            (object) [
+                'title' => 'PHP 8.4 Brings Cleaner Syntax and Better Performance',
+                'created_at' => 'November 15, 2026',
+                'author' => 'Simon',
+                'body' => 'Property hooks, asymmetric visibility, and new array functions continue to make PHP a solid choice for web applications.',
+            ],
+        ];
+        view('tech', compact('title', 'posts'));
+    }
+
     public function test() {
         $db = new DB();
     }
